@@ -1,0 +1,161 @@
+Country/Territory,Continent,Year,Population
+India,Asia,1970,555189792.0
+China,Asia,1970,822534450.0
+United States,North America,1970,209513341.0
+Indonesia,Asia,1970,115228394.0
+Pakistan,Asia,1970,58142401.0
+Nigeria,Africa,1970,55636274.0
+Brazil,South America,1970,96369875.0
+Bangladesh,Asia,1970,67541860.0
+Russia,Europe,1970,130123300.0
+Mexico,North America,1970,50313083.0
+Japan,Asia,1970,104345000.0
+Ethiopia,Africa,1970,28415000.0
+Philippines,Asia,1970,37540000.0
+Egypt,Africa,1970,33574200.0
+Vietnam,Asia,1970,42729028.0
+Democratic Republic of the Congo,Africa,1970,21027875.0
+Turkey,Asia,1970,35758000.0
+Iran,Asia,1970,28110000.0
+Germany,Europe,1970,78169289.0
+Thailand,Asia,1970,35745000.0
+India,Asia,1980,698952844.0
+China,Asia,1980,987491285.0
+United States,North America,1980,227224681.0
+Indonesia,Asia,1980,148177096.0
+Pakistan,Asia,1980,80624057.0
+Nigeria,Africa,1980,71618783.0
+Brazil,South America,1980,122958167.0
+Bangladesh,Asia,1980,81654637.0
+Russia,Europe,1980,138126619.0
+Mexico,North America,1980,68347395.0
+Japan,Asia,1980,116807000.0
+Ethiopia,Africa,1980,35132408.0
+Philippines,Asia,1980,48317000.0
+Egypt,Africa,1980,44265677.0
+Vietnam,Asia,1980,53013300.0
+Democratic Republic of the Congo,Africa,1980,26709233.0
+Turkey,Asia,1980,44439000.0
+Iran,Asia,1980,39130000.0
+Germany,Europe,1980,78289000.0
+Thailand,Asia,1980,47025844.0
+India,Asia,1990,873277798.0
+China,Asia,1990,1153704252.0
+United States,North America,1990,249622814.0
+Indonesia,Asia,1990,181413402.0
+Pakistan,Asia,1990,107647921.0
+Nigeria,Africa,1990,95617345.0
+Brazil,South America,1990,149003225.0
+Bangladesh,Asia,1990,105256073.0
+Russia,Europe,1990,148005704.0
+Mexico,North America,1990,84213498.0
+Japan,Asia,1990,123537000.0
+Ethiopia,Africa,1990,47887865.0
+Philippines,Asia,1990,61895000.0
+Egypt,Africa,1990,59090713.0
+Vietnam,Asia,1990,66016400.0
+Democratic Republic of the Congo,Africa,1990,35652084.0
+Turkey,Asia,1990,54508000.0
+Iran,Asia,1990,58946000.0
+Germany,Europe,1990,79433029.0
+Thailand,Asia,1990,56582000.0
+India,Asia,2000,1059633675.0
+China,Asia,2000,1264099069.0
+United States,North America,2000,282162411.0
+Indonesia,Asia,2000,214072421.0
+Pakistan,Asia,2000,142343578.0
+Nigeria,Africa,2000,122851984.0
+Brazil,South America,2000,174790340.0
+Bangladesh,Asia,2000,129193327.0
+Russia,Europe,2000,146844839.0
+Mexico,North America,2000,99775686.0
+Japan,Asia,2000,126843000.0
+Ethiopia,Africa,2000,65578031.0
+Philippines,Asia,2000,77991569.0
+Egypt,Africa,2000,68035486.0
+Vietnam,Asia,2000,79001142.0
+Democratic Republic of the Congo,Africa,2000,47252949.0
+Turkey,Asia,2000,64114000.0
+Iran,Asia,2000,65540000.0
+Germany,Europe,2000,81551000.0
+Thailand,Asia,2000,62343015.0
+India,Asia,2010,1240613620.0
+China,Asia,2010,1359821465.0
+United States,North America,2010,309011475.0
+Indonesia,Asia,2010,244016173.0
+Pakistan,Asia,2010,179424641.0
+Nigeria,Africa,2010,152217341.0
+Brazil,South America,2010,196353492.0
+Bangladesh,Asia,2010,142958587.0
+Russia,Europe,2010,143242599.0
+Mexico,North America,2010,114092963.0
+Japan,Asia,2010,128105431.0
+Ethiopia,Africa,2010,87639964.0
+Philippines,Asia,2010,93966780.0
+Egypt,Africa,2010,87252680.0
+Vietnam,Asia,2010,87411012.0
+Democratic Republic of the Congo,Africa,2010,66203293.0
+Turkey,Asia,2010,73195335.0
+Iran,Asia,2010,73137148.0
+Germany,Europe,2010,81325090.0
+Thailand,Asia,2010,66402317.0
+India,Asia,2015,1322866505.0
+China,Asia,2015,1393715448.0
+United States,North America,2015,320878310.0
+Indonesia,Asia,2015,258383256.0
+Pakistan,Asia,2015,208337820.0
+Nigeria,Africa,2015,181137448.0
+Brazil,South America,2015,204471769.0
+Bangladesh,Asia,2015,156256276.0
+Russia,Europe,2015,144668389.0
+Mexico,North America,2015,120687186.0
+Japan,Asia,2015,127974958.0
+Ethiopia,Africa,2015,102471895.0
+Philippines,Asia,2015,102113212.0
+Egypt,Africa,2015,97041072.0
+Vietnam,Asia,2015,92677082.0
+Democratic Republic of the Congo,Africa,2015,78735917.0
+Turkey,Asia,2015,78271472.0
+Iran,Asia,2015,79109272.0
+Germany,Europe,2015,81686611.0
+Thailand,Asia,2015,69428453.0
+India,Asia,2020,1396387127.0
+China,Asia,2020,1424929781.0
+United States,North America,2020,335942003.0
+Indonesia,Asia,2020,271857970.0
+Pakistan,Asia,2020,227196741.0
+Nigeria,Africa,2020,208327405.0
+Brazil,South America,2020,213196304.0
+Bangladesh,Asia,2020,169356251.0
+Russia,Europe,2020,145617329.0
+Mexico,North America,2020,126014024.0
+Japan,Asia,2020,125245502.0
+Ethiopia,Africa,2020,117876227.0
+Philippines,Asia,2020,111046910.0
+Egypt,Africa,2020,107465250.0
+Vietnam,Asia,2020,96648685.0
+Democratic Republic of the Congo,Africa,2020,92377993.0
+Turkey,Asia,2020,84339067.0
+Iran,Asia,2020,87290193.0
+Germany,Europe,2020,83328988.0
+Thailand,Asia,2020,71475664.0
+India,Asia,2022,1417173173.0
+China,Asia,2022,1425887337.0
+United States,North America,2022,338289857.0
+Indonesia,Asia,2022,271857970.0
+Pakistan,Asia,2022,235824862.0
+Nigeria,Africa,2022,218541212.0
+Brazil,South America,2022,215313498.0
+Bangladesh,Asia,2022,171186372.0
+Russia,Europe,2022,144713314.0
+Mexico,North America,2022,127504125.0
+Japan,Asia,2022,123951692.0
+Ethiopia,Africa,2022,123379924.0
+Philippines,Asia,2022,115559009.0
+Egypt,Africa,2022,110990103.0
+Vietnam,Asia,2022,98186856.0
+Democratic Republic of the Congo,Africa,2022,99010212.0
+Turkey,Asia,2022,85341241.0
+Iran,Asia,2022,88550570.0
+Germany,Europe,2022,83369843.0
+Thailand,Asia,2022,71697030.0
